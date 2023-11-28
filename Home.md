@@ -11,7 +11,7 @@ Messagebox is a message of the program. It's report errors, informations, option
 ## Sys
 Sys is a basic library in python. She is a root of the many libraries in Python, or all.
 ## Random
-Random is a lottery library in python.
+Random is a door prize library in python.
 
 And remember:
 
